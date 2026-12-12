@@ -1,9 +1,12 @@
 import os
 
+# Thesis: humans keep the edge because taste is refusing features, while
+# an agent's default is to comply and add. One sentence, <=180 chars,
+# written raw with no trailing newline.
 ENTRY = (
-    "By the end of 2027 agents will ship better everyday apps because "
-    "shipping became a search, not a craft: ten thousand designs tried "
-    "overnight beats one human bet per quarter."
+    "Humans will still ship better everyday apps at the end of 2027, "
+    "because taste means refusing features, and an agent's whole job "
+    "is saying yes faster."
 )
 
 OUT_PATH = "/output/entry.txt"
